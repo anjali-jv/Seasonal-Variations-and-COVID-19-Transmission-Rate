@@ -19,11 +19,11 @@ How do seasonal variations in the U.S. affect the transmission rate of COVID-19?
 
 - Parameters:
 
- - Transmission rate (β) estimated from case/death data.
+  - Transmission rate (β) estimated from case/death data.
 
- - Recovery rate (ν) = 0.1 (10-day infectious period).
+  - Recovery rate (ν) = 0.1 (10-day infectious period).
 
-- Euler’s Method used to approximate S(t), I(t), R(t).
+ - Euler’s Method used to approximate S(t), I(t), R(t).
 
 - Seasonal variation analysis: Dec 2020 – Feb 2023, split into Spring, Summer, Fall, Winter.
 
